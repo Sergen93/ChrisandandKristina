@@ -14,11 +14,11 @@ The page guests reach by scanning the QR code on the invitation. It skips the en
 - Order of the day: ceremony 1:30 pm, drinks and canapés 3:30 pm, reception 5:30 pm, last dance 9:30 pm, farewell 10:00 pm.
 - Ceremony at St George Greek Orthodox Church, with parking notes. Reception at The Alpen, Mount Cotton.
 - Directions buttons that open Apple Maps on iPhone and Google Maps everywhere else.
-- Dress code, the RSVP date, and Call and Text buttons for RSVPs. The Text button starts the message with a line about the wedding.
+- Dress code, a Wishing Well note, the RSVP date, and Call and Text buttons for RSVPs. The Text button starts the message with a line about the wedding.
 - "Add to calendar" with the real times (1:30 pm to 10:00 pm), handled per device in the same way as the save the date.
 - A live countdown to the ceremony, petals, and sections that fade in as you scroll. Tapping the flowers or the wax seal scatters petals.
-- Quick links under the names jump straight to the ceremony, the reception or the RSVP.
-- **The order of the day is a scrolling watercolour scene.** A painted scene pins to the top of the screen while the timeline scrolls underneath, and a group of four guests walks through it as you scroll: past St George's (with falling petals), through the amphitheatre garden with champagne, into the pavilion at golden hour with festoon lights, past the last dance under string lights, and through a sparkler send-off at the farewell. Each scene paints itself in as the guests arrive, and the matching stop in the timeline lights up. Guests with "reduce motion" switched on see a single still painting instead.
+- Ceremony, Reception and RSVP buttons under the countdown jump straight to that section.
+- **The order of the day is a scrolling watercolour scene.** A painted scene pins to the top of the screen while the timeline scrolls underneath, and a group of four guests walks through it as you scroll: past St George's (with falling petals), through the amphitheatre garden with champagne, into the pavilion at golden hour with festoon lights, past the last dance under string lights, and through a sparkler send-off at the farewell. Each scene paints itself in as the guests arrive, and the matching stop in the timeline lights up. The guests never go faster than a brisk walk, however fast someone scrolls; after a big fast scroll, the scene dissolves forward once the page stops so they don't have to race to catch up. Guests with "reduce motion" switched on see a single still painting instead.
 - A floating music button plays "Dahil Sa Iyo" (piano). It only plays when tapped, and a small "Play music" label points it out for the first few seconds.
 
 | File | What it is |
